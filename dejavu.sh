@@ -5,7 +5,7 @@ set -Eeuo pipefail
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 PROGS_FILE="${1:-$SCRIPT_DIR/static/progs.csv}"
 SRC_DIR="$HOME/.config/build"
-DOTFILES_REPO="https://github.com/me0mar/dotfiles"
+DOTFILES_REPO="https://github.com/0m-km/dotfiles"
 BETTERFOX_REPO="https://github.com/yokoffing/Betterfox"
 WALLPAPER_URL="https://raw.githubusercontent.com/dracula/wallpaper/master/first-collection/arch.png"
 DRACULA_GTK_URL="https://raw.githubusercontent.com/0m-km/dejavu/main/static/gtk/dracula-gtk.zip"
