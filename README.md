@@ -17,13 +17,6 @@ The old Arch Linux + Xorg/dwm version lives on the
 Run it as your normal user, not root; it asks for your sudo password once and
 keeps it alive while it runs. Log in on tty1 afterwards to start dwl.
 
-The Fedora Server installer gives the root volume only 15 GB of the disk by
-default. Grow it before running dejavu:
-
-```bash
-sudo lvextend -r -l +100%FREE /dev/mapper/fedora-root
-```
-
 ## Credits
 
 Made by Omar Gmar ([@me0mar](https://github.com/me0mar)). Inspired by
